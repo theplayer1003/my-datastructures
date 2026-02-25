@@ -1,0 +1,12 @@
+# 컴파일, 빌드 결과물
+.gradle/
+build/
+out/
+
+# 로컬 IDE 메타 데이터
+.idea/
+*.iml
+
+# OS 생성 메타 데이터
+.DS_Store
+Thumbs.db
